@@ -4,7 +4,7 @@ import type { TechKey } from "@/lib/tech";
 
 export const site = {
     name: "Andrew Hu",
-    location: "Chantilly, VA",
+    location: "Washington D.C. Area",
     bio: "Student and developer building apps and tools I find compelling and fun.",
     interests:
         "I also like lifting (175lbs bench), volleyball, piano, and matcha",
