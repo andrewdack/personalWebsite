@@ -36,13 +36,14 @@ export const work: WorkEntry[] = [
         dates: "Jun 2026 — Aug 2026",
         tech: ["go", "python", "docker"],
     },
-    // {
-    //     role: "Founding Organizer",
-    //     company: "TillyHacks",
-    //     url: "https://www.tillyhacks.org/",
-    //     description: "Chantilly High School's first ever student-led hackathon",
-    //     dates: "Dec 2025 — Present",
-    // },
+    {
+        role: "Founder",
+        company: "Satisfied",
+        url: "https://www.satisfiedprep.com",
+        description: "Free, no-nonsense digital SAT prep platform",
+        dates: "Oct 2025 — Present",
+        tech: ["nextjs", "typescript", "supabase"]
+    },
     // {
     //     role: "Captain & Software Lead",
     //     company: 'FTC Team 9073 "Knightrix"',
